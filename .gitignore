@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+.env
